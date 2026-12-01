@@ -1,12 +1,12 @@
 [package]
 name = "open_bi_sign"
-version = "2.0.2"
+version = "2.0.3"
 edition = "2021"
 
 authors = ["Perondas <thomas@perondas.dev>"]
 
 [dependencies]
-bi_fs_rs = "1.0.3"
+bi_fs_rs = "1.0.4"
 clap = { version = "4.5.23", features = ["derive"] }
 anyhow = "1.0.95"
 regex = "1.11.1"
